@@ -82,3 +82,4 @@ O jogo do curso, pra baixar: [material](a-maquina-aprende-a-jogar/material/)
 ## Computador em miniatura
 
 - [1.01 · Do interruptor às portas lógicas](computador-em-miniatura/1.01-do-interruptor-as-portas-logicas.md)
+- [1.02 · O meio somador](computador-em-miniatura/1.02-o-meio-somador.md)
